@@ -77,7 +77,7 @@ if you run into an error similar to:  cannot be loaded because running scripts i
 
 please make sure to run powershell as administrator and run:
 ```bash
-  Set-Exx`ecutionPolicy -ExecutionPolicy Unrestricted
+  Set-ExecutionPolicy -ExecutionPolicy Unrestricted
 ```
 
 #### ON success
